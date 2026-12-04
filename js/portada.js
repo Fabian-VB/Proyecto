@@ -3,8 +3,8 @@
 
 (function () {
   const CANTIDAD = 4;        // tarjetas por sección
-  const INTERVALO = 6000;    // milisegundos entre cambios
-  const FADE = 300;          // duración del desvanecido (debe coincidir con el CSS)
+  const INTERVALO = 7000;    // milisegundos entre cambios
+  const FADE = 850;          // ms que dura la salida escalonada (debe coincidir con el CSS)
 
   const datos = (typeof PELICULAS !== 'undefined' && Array.isArray(PELICULAS)) ? PELICULAS : [];
   const sinMovimiento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
