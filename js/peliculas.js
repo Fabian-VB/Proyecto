@@ -13,7 +13,7 @@ const PELICULAS = [
     director: "Frank Darabont",
     duracion: 142,
     sinopsis: "Un banquero condenado injustamente a cadena perpetua forja una amistad en prisión y mantiene viva la esperanza de ser libre.",
-    poster: "img/cadena-perpetua.jpg",
+    poster: "assets/cadena-perpetua.webp",
     genero: "Drama"
   },
   {
@@ -24,7 +24,7 @@ const PELICULAS = [
     director: "Francis Ford Coppola",
     duracion: 175,
     sinopsis: "El patriarca de una familia mafiosa entrega el control de su imperio a su hijo más reacio, que cambiará para siempre.",
-    poster: "img/el-padrino.jpg",
+    poster: "assets/el-padrino.webp",
     genero: "Drama"
   },
   {
@@ -35,7 +35,7 @@ const PELICULAS = [
     director: "Steven Spielberg",
     duracion: 195,
     sinopsis: "Un empresario alemán salva a más de mil judíos del Holocausto al emplearlos en sus fábricas.",
-    poster: "img/la-lista-de-schindler.jpg",
+    poster: "assets/la-lista-de-schindler.webp",
     genero: "Drama"
   },
   {
@@ -46,7 +46,7 @@ const PELICULAS = [
     director: "Sidney Lumet",
     duracion: 96,
     sinopsis: "Un jurado debe decidir la suerte de un joven acusado de asesinato, pero uno de ellos se atreve a dudar.",
-    poster: "img/12-hombres-en-pugna.jpg",
+    poster: "assets/12-hombres-en-pugna.webp",
     genero: "Drama"
   },
   {
@@ -57,7 +57,7 @@ const PELICULAS = [
     director: "Robert Zemeckis",
     duracion: 142,
     sinopsis: "Un hombre de gran corazón y pocas pretensiones vive, sin proponérselo, algunos de los momentos clave de la historia de su país.",
-    poster: "img/forrest-gump.jpg",
+    poster: "assets/forrest-gump.webp",
     genero: "Drama"
   },
   {
@@ -68,7 +68,7 @@ const PELICULAS = [
     director: "David Fincher",
     duracion: 139,
     sinopsis: "Un empleado insomne y un vendedor de jabones fundan un club clandestino de peleas que se les va de las manos.",
-    poster: "img/el-club-de-la-pelea.jpg",
+    poster: "assets/el-club-de-la-pelea.webp",
     genero: "Drama"
   },
   {
@@ -79,7 +79,7 @@ const PELICULAS = [
     director: "Gus Van Sant",
     duracion: 126,
     sinopsis: "Un joven conserje con un talento extraordinario para las matemáticas enfrenta su pasado con ayuda de un terapeuta.",
-    poster: "img/en-busca-del-destino.jpg",
+    poster: "assets/en-busca-del-destino.webp",
     genero: "Drama"
   },
   {
@@ -90,7 +90,7 @@ const PELICULAS = [
     director: "Sam Mendes",
     duracion: 122,
     sinopsis: "Un hombre de mediana edad, cansado de su rutina suburbana, decide darle un giro radical a su vida.",
-    poster: "img/belleza-americana.jpg",
+    poster: "assets/belleza-americana.webp",
     genero: "Drama"
   },
   {
@@ -101,7 +101,7 @@ const PELICULAS = [
     director: "Frank Darabont",
     duracion: 189,
     sinopsis: "Un guardia de una prisión descubre que uno de los condenados a muerte posee un don sobrenatural.",
-    poster: "img/la-milla-verde.jpg",
+    poster: "assets/la-milla-verde.webp",
     genero: "Drama"
   },
   {
@@ -112,7 +112,7 @@ const PELICULAS = [
     director: "Damien Chazelle",
     duracion: 107,
     sinopsis: "Un joven baterista ambicioso es llevado al límite por un instructor implacable en un conservatorio de música.",
-    poster: "img/whiplash.jpg",
+    poster: "assets/whiplash.webp",
     genero: "Drama"
   },
   {
@@ -123,7 +123,7 @@ const PELICULAS = [
     director: "Bong Joon-ho",
     duracion: 132,
     sinopsis: "Una familia sin recursos se infiltra poco a poco en la vida de una familia adinerada, con consecuencias inesperadas.",
-    poster: "img/parasitos.jpg",
+    poster: "assets/parasitos.webp",
     genero: "Drama"
   },
   {
@@ -134,7 +134,7 @@ const PELICULAS = [
     director: "Barry Jenkins",
     duracion: 111,
     sinopsis: "La vida de un joven afroamericano contada en tres etapas, mientras busca su identidad en un barrio difícil de Miami.",
-    poster: "img/luz-de-luna.jpg",
+    poster: "assets/luz-de-luna.webp",
     genero: "Drama"
   },
   {
@@ -145,7 +145,7 @@ const PELICULAS = [
     director: "Noah Baumbach",
     duracion: 137,
     sinopsis: "Una pareja de artistas atraviesa un divorcio que pone a prueba su relación y la custodia de su hijo.",
-    poster: "img/historia-de-un-matrimonio.jpg",
+    poster: "assets/historia-de-un-matrimonio.webp",
     genero: "Drama"
   },
   {
@@ -156,7 +156,7 @@ const PELICULAS = [
     director: "Kenneth Lonergan",
     duracion: 137,
     sinopsis: "Un hombre solitario regresa a su pueblo natal para hacerse cargo de su sobrino tras la muerte de su hermano.",
-    poster: "img/manchester-junto-al-mar.jpg",
+    poster: "assets/manchester-junto-al-mar.webp",
     genero: "Drama"
   },
   {
@@ -167,7 +167,7 @@ const PELICULAS = [
     director: "Ron Howard",
     duracion: 135,
     sinopsis: "La historia del matemático John Nash, su genio y su lucha contra la esquizofrenia.",
-    poster: "img/una-mente-brillante.jpg",
+    poster: "assets/una-mente-brillante.webp",
     genero: "Drama"
   },
   {
@@ -178,7 +178,7 @@ const PELICULAS = [
     director: "Roman Polanski",
     duracion: 150,
     sinopsis: "Un pianista judío polaco lucha por sobrevivir a la ocupación nazi en el gueto de Varsovia.",
-    poster: "img/el-pianista.jpg",
+    poster: "assets/el-pianista.webp",
     genero: "Drama"
   },
   {
@@ -189,7 +189,7 @@ const PELICULAS = [
     director: "Clint Eastwood",
     duracion: 132,
     sinopsis: "Un entrenador de boxeo veterano acepta entrenar a una joven decidida a convertirse en profesional.",
-    poster: "img/golpes-del-destino.jpg",
+    poster: "assets/golpes-del-destino.webp",
     genero: "Drama"
   },
   {
@@ -200,7 +200,7 @@ const PELICULAS = [
     director: "Alfonso Cuarón",
     duracion: 135,
     sinopsis: "Un año en la vida de una trabajadora doméstica de una familia de clase media en la Ciudad de México de los años setenta.",
-    poster: "img/roma.jpg",
+    poster: "assets/roma.webp",
     genero: "Drama"
   },
   {
@@ -211,7 +211,7 @@ const PELICULAS = [
     director: "Alejandro González Iñárritu",
     duracion: 154,
     sinopsis: "Un accidente de auto en la Ciudad de México cruza las vidas de tres personas de mundos muy distintos.",
-    poster: "img/amores-perros.jpg",
+    poster: "assets/amores-perros.webp",
     genero: "Drama"
   },
   {
@@ -222,7 +222,7 @@ const PELICULAS = [
     director: "Darren Aronofsky",
     duracion: 102,
     sinopsis: "Cuatro personas ven cómo sus sueños se destruyen por la adicción en un descenso devastador.",
-    poster: "img/requiem-por-un-sueno.jpg",
+    poster: "assets/requiem-por-un-sueno.webp",
     genero: "Drama"
   }
 ];
