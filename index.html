@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CodeFix | Cine de drama - Un proyecto de CodeFlix</title>
+  <meta name="description" content="CodeFix, sitio de cine de drama. Un proyecto de CodeFlix.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__barra">
+      <a class="marca" href="index.html" aria-label="CodeFix, ir al inicio">
+        <span class="marca__logo" aria-hidden="true">CF</span>
+        <span class="marca__nombre">CodeFix <span class="marca__genero">Drama</span></span>
+      </a>
+
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-boton__texto">Menú</span>
+      </button>
+
+      <nav class="menu" id="menu-principal" aria-label="Principal">
+        <ul class="menu__lista">
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="index.html#catalogo">Catálogo</a></li>
+          <li><a href="pages/contacto.html">Contacto</a></li>
+          <li><a href="pages/acerca.html">Acerca de</a></li>
+        </ul>
+      </nav>
+
+      <span class="sello">Parte de CodeFlix</span>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="contenedor hero__grid">
+        <div class="hero__texto">
+          <h1 id="hero-titulo">Recomendación</h1>
+          <p>CodeFix reúne películas de drama: historias de personajes, decisiones difíciles y emociones reales. Explora el catálogo, busca por título y recomiéndanos tu favorita.</p>
+          <a class="boton boton--claro" href="index.html#catalogo">Ver catálogo</a>
+        </div>
+        <div class="hero__imagen" role="img" aria-label="Imagen de portada del género drama (por definir)"></div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="destacadas-titulo">
+      <div class="contenedor">
+        <h2 id="destacadas-titulo">Películas destacadas</h2>
+        <div class="rejilla" id="destacadas">
+          <article class="tarjeta"><a href="pages/detalle.html">
+            <div class="tarjeta__poster" role="img" aria-label="Póster de la película (por definir)"></div>
+            <h3 class="tarjeta__titulo">Título de la película</h3><p class="tarjeta__meta">Año</p></a></article>
+          <article class="tarjeta"><a href="pages/detalle.html">
+            <div class="tarjeta__poster" role="img" aria-label="Póster de la película (por definir)"></div>
+            <h3 class="tarjeta__titulo">Título de la película</h3><p class="tarjeta__meta">Año</p></a></article>
+          <article class="tarjeta"><a href="pages/detalle.html">
+            <div class="tarjeta__poster" role="img" aria-label="Póster de la película (por definir)"></div>
+            <h3 class="tarjeta__titulo">Título de la película</h3><p class="tarjeta__meta">Año</p></a></article>
+          <article class="tarjeta"><a href="pages/detalle.html">
+            <div class="tarjeta__poster" role="img" aria-label="Póster de la película (por definir)"></div>
+            <h3 class="tarjeta__titulo">Título de la película</h3><p class="tarjeta__meta">Año</p></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--alterna" aria-labelledby="recientes-titulo">
+      <div class="contenedor">
+        <h2 id="recientes-titulo">Agregadas recientemente</h2>
+        <div class="rejilla" id="recientes">
+          <article class="tarjeta"><a href="pages/detalle.html">
+            <div class="tarjeta__poster" role="img" aria-label="Póster de la película (por definir)"></div>
+            <h3 class="tarjeta__titulo">Título de la película</h3><p class="tarjeta__meta">Año</p></a></article>
+          <article class="tarjeta"><a href="pages/detalle.html">
+            <div class="tarjeta__poster" role="img" aria-label="Póster de la película (por definir)"></div>
+            <h3 class="tarjeta__titulo">Título de la película</h3><p class="tarjeta__meta">Año</p></a></article>
+          <article class="tarjeta"><a href="pages/detalle.html">
+            <div class="tarjeta__poster" role="img" aria-label="Póster de la película (por definir)"></div>
+            <h3 class="tarjeta__titulo">Título de la película</h3><p class="tarjeta__meta">Año</p></a></article>
+          <article class="tarjeta"><a href="pages/detalle.html">
+            <div class="tarjeta__poster" role="img" aria-label="Póster de la película (por definir)"></div>
+            <h3 class="tarjeta__titulo">Título de la película</h3><p class="tarjeta__meta">Año</p></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" aria-label="Catálogo"></section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__contenido">
+      <p><strong>CodeFix</strong> · Un proyecto de <strong>CodeFlix</strong></p>
+    </div>
+  </footer>
+</body>
+</html>
