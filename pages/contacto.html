@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | CodeFix Drama - Un proyecto de CodeFlix</title>
+  <meta name="description" content="Contacta a CodeFix y cuéntanos qué películas de drama te gustan.">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/contacto.css">
+  <script src="../js/menu.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script src="../js/contacto.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__barra">
+      <a class="marca" href="../index.html" aria-label="CodeFix, ir al inicio">
+        <span class="marca__logo" aria-hidden="true">CF</span>
+        <span class="marca__nombre">CodeFix <span class="marca__genero">Drama</span></span>
+      </a>
+
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-boton__texto">Menú</span>
+      </button>
+
+      <nav class="menu" id="menu-principal" aria-label="Principal">
+        <ul class="menu__lista">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../index.html#catalogo">Catálogo</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+          <li><a href="acerca.html">Acerca de</a></li>
+        </ul>
+      </nav>
+
+      <span class="sello">Parte de CodeFlix</span>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="seccion">
+      <div class="contenedor contenedor--estrecho">
+        <p class="migas"><a href="../index.html">← Volver al inicio</a></p>
+        <h1>Contacto</h1>
+        <p class="intro">Cuéntanos qué tipo de drama te gusta. Son menos de 2 minutos. Los campos con <span class="obligatorio" aria-hidden="true">*</span><span class="solo-lectores">asterisco</span> son obligatorios.</p>
+
+        <form id="contacto" class="formulario" novalidate>
+
+          <div class="campo">
+            <label for="nombre">Tu nombre (opcional)</label>
+            <input type="text" id="nombre" name="nombre" autocomplete="given-name">
+          </div>
+
+          <fieldset class="campo" aria-describedby="err-frecuencia">
+            <legend>1. ¿Con qué frecuencia ves películas de drama? <span class="obligatorio" aria-hidden="true">*</span></legend>
+            <label class="opcion"><input type="radio" name="frecuencia" value="Casi nunca"> Casi nunca</label>
+            <label class="opcion"><input type="radio" name="frecuencia" value="Una vez al mes"> Una vez al mes</label>
+            <label class="opcion"><input type="radio" name="frecuencia" value="Cada semana"> Cada semana</label>
+            <label class="opcion"><input type="radio" name="frecuencia" value="Casi todos los días"> Casi todos los días</label>
+            <p class="campo__error" id="err-frecuencia" hidden>Elige una opción.</p>
+          </fieldset>
+
+          <fieldset class="campo" aria-describedby="err-tipos">
+            <legend>2. ¿Qué tipo de drama prefieres? (elige uno o más) <span class="obligatorio" aria-hidden="true">*</span></legend>
+            <label class="opcion"><input type="checkbox" name="tipos" value="Histórico"> Histórico</label>
+            <label class="opcion"><input type="checkbox" name="tipos" value="Romántico"> Romántico</label>
+            <label class="opcion"><input type="checkbox" name="tipos" value="Familiar"> Familiar</label>
+            <label class="opcion"><input type="checkbox" name="tipos" value="Social"> Social o de denuncia</label>
+            <label class="opcion"><input type="checkbox" name="tipos" value="Psicológico"> Psicológico</label>
+            <label class="opcion"><input type="checkbox" name="tipos" value="Biográfico"> Biográfico</label>
+            <p class="campo__error" id="err-tipos" hidden>Elige al menos una opción.</p>
+          </fieldset>
+
+          <fieldset class="campo" aria-describedby="err-calificacion">
+            <legend>3. ¿Cómo calificas el catálogo de CodeFix? (1 = malo, 5 = excelente) <span class="obligatorio" aria-hidden="true">*</span></legend>
+            <div class="escala">
+              <label class="opcion"><input type="radio" name="calificacion" value="1"> 1</label>
+              <label class="opcion"><input type="radio" name="calificacion" value="2"> 2</label>
+              <label class="opcion"><input type="radio" name="calificacion" value="3"> 3</label>
+              <label class="opcion"><input type="radio" name="calificacion" value="4"> 4</label>
+              <label class="opcion"><input type="radio" name="calificacion" value="5"> 5</label>
+            </div>
+            <p class="campo__error" id="err-calificacion" hidden>Elige una calificación.</p>
+          </fieldset>
+
+          <div class="campo">
+            <label for="recomendacion">4. ¿Qué película de drama nos recomiendas? (opcional)</label>
+            <input type="text" id="recomendacion" name="recomendacion" placeholder="Ej. Cinema Paradiso">
+          </div>
+
+          <div class="campo">
+            <label for="comentarios">5. ¿Qué mejorarías de la página? (opcional)</label>
+            <textarea id="comentarios" name="comentarios" rows="4"></textarea>
+          </div>
+
+          <p class="campo__error" id="err-envio" role="alert" hidden></p>
+
+          <div class="formulario__acciones">
+            <button class="boton" type="submit">Enviar respuestas</button>
+            <button class="boton boton--claro boton--borde" type="reset">Borrar todo</button>
+          </div>
+        </form>
+
+        <section id="gracias" class="gracias" tabindex="-1" aria-labelledby="gracias-titulo" hidden>
+          <h2 id="gracias-titulo">¡Gracias por responder!</h2>
+          <p>Estas son tus respuestas:</p>
+          <dl id="resumen" class="resumen"></dl>
+          <div class="formulario__acciones">
+            <button class="boton" type="button" id="reiniciar">Responder de nuevo</button>
+            <a class="boton boton--claro boton--borde" href="../index.html#catalogo">Ver catálogo</a>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__contenido">
+      <p><strong>CodeFix</strong> · Un proyecto de <strong>CodeFlix</strong></p>
+    </div>
+  </footer>
+</body>
+</html>

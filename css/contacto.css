@@ -1,0 +1,61 @@
+/* Estilos de la página de contacto. Usa las variables de styles.css. */
+
+.contenedor--estrecho { max-width: 720px; }
+
+.migas { margin: 0 0 1rem; }
+.migas a { color: var(--gris-equipo); }
+.intro { margin: 0 0 1.5rem; color: var(--gris-medio); }
+
+.obligatorio { color: #b91c1c; font-weight: 700; }
+.solo-lectores {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.formulario,
+.gracias {
+  background: var(--blanco);
+  border: 1px solid var(--gris-claro);
+  border-radius: var(--radio);
+  padding: 1.5rem;
+}
+.gracias:focus { outline: none; }
+
+.campo { margin: 0 0 1.5rem; padding: 0; border: 0; min-width: 0; }
+.campo > label,
+.campo > legend { display: block; font-weight: 600; margin-bottom: .5rem; padding: 0; }
+
+.campo input[type="text"],
+.campo textarea {
+  width: 100%;
+  font: inherit;
+  padding: .65rem .8rem;
+  border: 1px solid var(--gris-medio);
+  border-radius: 6px;
+  background: var(--blanco);
+  color: var(--texto);
+}
+.campo textarea { resize: vertical; }
+
+.opcion { display: flex; align-items: center; gap: .6rem; padding: .35rem 0; cursor: pointer; }
+.opcion input { width: 1.1rem; height: 1.1rem; accent-color: var(--gris-equipo); }
+
+.escala { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+
+.campo__error { margin: .5rem 0 0; color: #b91c1c; font-weight: 600; font-size: .9rem; }
+.campo--error { border-left: 4px solid #b91c1c; padding-left: .75rem; }
+
+.formulario__acciones { display: flex; flex-wrap: wrap; gap: .75rem; }
+.formulario__acciones .boton { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+.boton--borde { border: 1px solid var(--gris-medio) !important; }
+
+.resumen { margin: 0 0 1.5rem; }
+.resumen dt { font-weight: 700; margin-top: .75rem; }
+.resumen dd { margin: 0; color: var(--gris-oscuro); overflow-wrap: anywhere; }
+
+@media (max-width: 700px) {
+  .formulario, .gracias { padding: 1rem; }
+}
