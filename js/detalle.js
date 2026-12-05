@@ -1,5 +1,5 @@
 // Ficha de detalle de una película. Lee "?id=" de la URL y busca los datos en PELICULAS.
-// Requiere que js/peliculas.js se cargue antes (define PELICULAS).
+// Requiere que js/peliculas.js y js/utilidades.js se carguen antes (PELICULAS y CodeFlixUtil).
 
 (function () {
   const contenedor = document.getElementById('detalle-pelicula');
@@ -9,7 +9,8 @@
 
   const peliculas = (typeof PELICULAS !== 'undefined' && Array.isArray(PELICULAS)) ? PELICULAS : [];
   const idParam = new URLSearchParams(window.location.search).get('id');
-  const pelicula = peliculas.find(function (p) { return String(p.id) === idParam; });
+  const util = window.CodeFlixUtil;
+  const pelicula = util.buscarPorId(peliculas, idParam);
 
   function crearPoster(p) {
     const caja = document.createElement('div');
@@ -194,16 +195,6 @@
     contenedor.append(h1, p, volver);
   }
 
-  function elegirSimilares(actual) {
-    const mismoSubgenero = peliculas.filter(function (p) {
-      return p.id !== actual.id && p.subgenero === actual.subgenero;
-    });
-    const otras = peliculas.filter(function (p) {
-      return p.id !== actual.id && p.subgenero !== actual.subgenero;
-    });
-    return mismoSubgenero.concat(otras).slice(0, 6);
-  }
-
   function mostrarPelicula(p) {
     document.title = p.titulo + ' | CodeFlix Drama';
 
@@ -265,7 +256,8 @@
     sinopsis.append(h2Sinopsis, textoSinopsis);
     info.append(sinopsis);
 
-    if (p.trailerId) {
+    const srcTrailer = util.urlTrailer(p);
+    if (srcTrailer) {
       const trailer = document.createElement('div');
       trailer.className = 'detalle__bloque';
       const h2Trailer = document.createElement('h2');
@@ -273,7 +265,7 @@
       const envoltura = document.createElement('div');
       envoltura.className = 'detalle__trailer';
       const iframe = document.createElement('iframe');
-      iframe.src = 'https://www.youtube.com/embed/' + encodeURIComponent(p.trailerId);
+      iframe.src = srcTrailer;
       iframe.title = 'Tráiler de ' + p.titulo;
       iframe.allowFullscreen = true;
       envoltura.append(iframe);
@@ -285,7 +277,7 @@
     contenedor.append(grid, crearSeccionNotas(p));
 
     if (seccionSimilares && rejillaSimilares) {
-      const similares = elegirSimilares(p);
+      const similares = util.elegirSimilares(peliculas, p, 6, 3);
       if (similares.length) {
         rejillaSimilares.append(...similares.map(crearTarjeta));
         seccionSimilares.hidden = false;

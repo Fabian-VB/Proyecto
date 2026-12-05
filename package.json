@@ -1,0 +1,8 @@
+{
+  "name": "codeflix-drama",
+  "private": true,
+  "description": "CodeFlix Drama: sitio estático de cine por género (proyecto final de Ingeniería de Software).",
+  "scripts": {
+    "test": "node --test"
+  }
+}

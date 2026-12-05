@@ -21,7 +21,7 @@ const PELICULAS = [
     subgenero: "Social",
     reparto: ["Tim Robbins", "Morgan Freeman", "Bob Gunton"],
     calificacion: 9.3,
-    trailerId: ""
+    trailerId: "PLl99DlL6b4"
   },
   {
     id: 2,
@@ -36,7 +36,7 @@ const PELICULAS = [
     subgenero: "Familiar",
     reparto: ["Marlon Brando", "Al Pacino", "James Caan"],
     calificacion: 9.2,
-    trailerId: ""
+    trailerId: "AWj8yr3wAX0"
   },
   {
     id: 3,
@@ -51,7 +51,7 @@ const PELICULAS = [
     subgenero: "Histórico",
     reparto: ["Liam Neeson", "Ben Kingsley", "Ralph Fiennes"],
     calificacion: 9.0,
-    trailerId: ""
+    trailerId: "JdRGC-w9syA"
   },
   {
     id: 4,
@@ -66,7 +66,7 @@ const PELICULAS = [
     subgenero: "Social",
     reparto: ["Henry Fonda", "Lee J. Cobb", "Martin Balsam"],
     calificacion: 9.0,
-    trailerId: ""
+    trailerId: "_13J_9B5jEk"
   },
   {
     id: 5,
@@ -81,7 +81,7 @@ const PELICULAS = [
     subgenero: "Histórico",
     reparto: ["Tom Hanks", "Robin Wright", "Gary Sinise"],
     calificacion: 8.8,
-    trailerId: ""
+    trailerId: "eYSnxZKTZzU"
   },
   {
     id: 6,
@@ -96,7 +96,7 @@ const PELICULAS = [
     subgenero: "Psicológico",
     reparto: ["Brad Pitt", "Edward Norton", "Helena Bonham Carter"],
     calificacion: 8.8,
-    trailerId: ""
+    trailerId: "qtRKdVHc-cE"
   },
   {
     id: 7,
@@ -111,7 +111,7 @@ const PELICULAS = [
     subgenero: "Psicológico",
     reparto: ["Matt Damon", "Robin Williams", "Ben Affleck"],
     calificacion: 8.3,
-    trailerId: ""
+    trailerId: "ReIJ1lbL-Q8"
   },
   {
     id: 8,
@@ -126,7 +126,7 @@ const PELICULAS = [
     subgenero: "Familiar",
     reparto: ["Kevin Spacey", "Annette Bening", "Thora Birch"],
     calificacion: 8.3,
-    trailerId: ""
+    trailerId: "Ly7rq5EsTC8"
   },
   {
     id: 9,
@@ -141,7 +141,7 @@ const PELICULAS = [
     subgenero: "Social",
     reparto: ["Tom Hanks", "Michael Clarke Duncan", "David Morse"],
     calificacion: 8.6,
-    trailerId: ""
+    trailerId: "Ki4haFrqSrw"
   },
   {
     id: 10,
@@ -156,7 +156,7 @@ const PELICULAS = [
     subgenero: "Psicológico",
     reparto: ["Miles Teller", "J.K. Simmons", "Paul Reiser"],
     calificacion: 8.5,
-    trailerId: ""
+    trailerId: "tYkuvB2f5XU"
   },
   {
     id: 11,
@@ -171,7 +171,7 @@ const PELICULAS = [
     subgenero: "Social",
     reparto: ["Song Kang-ho", "Lee Sun-kyun", "Cho Yeo-jeong"],
     calificacion: 8.5,
-    trailerId: ""
+    trailerId: "isOGD_7hNIY"
   },
   {
     id: 12,
@@ -186,7 +186,7 @@ const PELICULAS = [
     subgenero: "Psicológico",
     reparto: ["Trevante Rhodes", "André Holland", "Janelle Monáe"],
     calificacion: 7.4,
-    trailerId: ""
+    trailerId: "9NJj12tJzqc"
   },
   {
     id: 13,
@@ -201,7 +201,7 @@ const PELICULAS = [
     subgenero: "Familiar",
     reparto: ["Scarlett Johansson", "Adam Driver", "Laura Dern"],
     calificacion: 7.9,
-    trailerId: ""
+    trailerId: "BHi-a1n8t7M"
   },
   {
     id: 14,
@@ -216,7 +216,7 @@ const PELICULAS = [
     subgenero: "Familiar",
     reparto: ["Casey Affleck", "Michelle Williams", "Kyle Chandler"],
     calificacion: 7.8,
-    trailerId: ""
+    trailerId: "gsVoD0pTge0"
   },
   {
     id: 15,
@@ -231,7 +231,7 @@ const PELICULAS = [
     subgenero: "Biográfico",
     reparto: ["Russell Crowe", "Jennifer Connelly", "Ed Harris"],
     calificacion: 8.2,
-    trailerId: ""
+    trailerId: "nIR3wj9Ssaw"
   },
   {
     id: 16,
@@ -246,7 +246,7 @@ const PELICULAS = [
     subgenero: "Histórico",
     reparto: ["Adrien Brody", "Thomas Kretschmann", "Frank Finlay"],
     calificacion: 8.5,
-    trailerId: ""
+    trailerId: "BFwGqLa_oAo"
   },
   {
     id: 17,
@@ -261,7 +261,7 @@ const PELICULAS = [
     subgenero: "Psicológico",
     reparto: ["Clint Eastwood", "Hilary Swank", "Morgan Freeman"],
     calificacion: 8.1,
-    trailerId: ""
+    trailerId: "rF0Rf8hIKpg"
   },
   {
     id: 18,
@@ -276,7 +276,7 @@ const PELICULAS = [
     subgenero: "Social",
     reparto: ["Yalitza Aparicio", "Marina de Tavira", "Diego Cortina Autrey"],
     calificacion: 7.7,
-    trailerId: ""
+    trailerId: "sKVYRtE-kXI"
   },
   {
     id: 19,
@@ -291,7 +291,7 @@ const PELICULAS = [
     subgenero: "Social",
     reparto: ["Gael García Bernal", "Vanessa Bauche", "Emilio Echevarría"],
     calificacion: 8.1,
-    trailerId: ""
+    trailerId: "Evit4JKiUVM"
   },
   {
     id: 20,
@@ -306,6 +306,11 @@ const PELICULAS = [
     subgenero: "Psicológico",
     reparto: ["Ellen Burstyn", "Jared Leto", "Jennifer Connelly"],
     calificacion: 8.3,
-    trailerId: ""
+    trailerId: "QBwzN4v1vA0"
   }
 ];
+
+// Permite usar los datos en las pruebas con Node (en el navegador no hace nada).
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = PELICULAS;
+}
