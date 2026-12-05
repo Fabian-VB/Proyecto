@@ -17,7 +17,7 @@
 
 .formulario,
 .gracias {
-  background: var(--blanco);
+  background: var(--superficie);
   border: 1px solid var(--gris-claro);
   border-radius: var(--radio);
   padding: 1.5rem;
@@ -35,7 +35,7 @@
   padding: .65rem .8rem;
   border: 1px solid var(--gris-medio);
   border-radius: 6px;
-  background: var(--blanco);
+  background: var(--superficie);
   color: var(--texto);
 }
 .campo textarea { resize: vertical; }
@@ -54,7 +54,7 @@
 
 .resumen { margin: 0 0 1.5rem; }
 .resumen dt { font-weight: 700; margin-top: .75rem; }
-.resumen dd { margin: 0; color: var(--gris-oscuro); overflow-wrap: anywhere; }
+.resumen dd { margin: 0; color: var(--texto); overflow-wrap: anywhere; }
 
 @media (max-width: 700px) {
   .formulario, .gracias { padding: 1rem; }

@@ -57,6 +57,11 @@
 
     enlace.append(crearPoster(p), titulo, meta);
     tarjeta.append(enlace);
+
+    if (window.Favoritos) {
+      tarjeta.append(window.Favoritos.crearBoton(p.id));
+    }
+
     return tarjeta;
   }
 

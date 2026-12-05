@@ -3,22 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contacto | CodeFix Drama - Un proyecto de CodeFlix</title>
-  <meta name="description" content="Contacta a CodeFix y cuéntanos qué películas de drama te gustan.">
+  <title>Contacto | CodeFlix Drama - Un proyecto de CodeFlix</title>
+  <meta name="description" content="Contacta a CodeFlix y cuéntanos qué películas de drama te gustan.">
+  <script src="../js/tema-temprano.js"></script>
   <link rel="stylesheet" href="../css/styles.css">
   <link rel="stylesheet" href="../css/contacto.css">
   <script src="../js/menu.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
   <script src="../js/contacto.js" defer></script>
+  <script src="../js/tema.js" defer></script>
 </head>
 <body>
   <a class="salto" href="#contenido">Saltar al contenido</a>
 
   <header class="encabezado">
     <div class="contenedor encabezado__barra">
-      <a class="marca" href="../index.html" aria-label="CodeFix, ir al inicio">
+      <a class="marca" href="../index.html" aria-label="CodeFlix, ir al inicio">
         <span class="marca__logo" aria-hidden="true">CF</span>
-        <span class="marca__nombre">CodeFix <span class="marca__genero">Drama</span></span>
+        <span class="marca__nombre">CodeFlix <span class="marca__genero">Drama</span></span>
       </a>
 
       <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
@@ -30,11 +32,13 @@
           <li><a href="../index.html">Inicio</a></li>
           <li><a href="../index.html#catalogo">Catálogo</a></li>
           <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+          <li><a href="favoritos.html">Favoritos</a></li>
           <li><a href="acerca.html">Acerca de</a></li>
         </ul>
       </nav>
 
       <span class="sello">Parte de CodeFlix</span>
+      <button class="tema-boton" id="tema-boton" type="button" aria-pressed="false">🌙 Modo oscuro</button>
     </div>
   </header>
 
@@ -73,7 +77,7 @@
           </fieldset>
 
           <fieldset class="campo" aria-describedby="err-calificacion">
-            <legend>3. ¿Cómo calificas el catálogo de CodeFix? (1 = malo, 5 = excelente) <span class="obligatorio" aria-hidden="true">*</span></legend>
+            <legend>3. ¿Cómo calificas el catálogo de CodeFlix? (1 = malo, 5 = excelente) <span class="obligatorio" aria-hidden="true">*</span></legend>
             <div class="escala">
               <label class="opcion"><input type="radio" name="calificacion" value="1"> 1</label>
               <label class="opcion"><input type="radio" name="calificacion" value="2"> 2</label>
@@ -117,7 +121,7 @@
 
   <footer class="pie">
     <div class="contenedor pie__contenido">
-      <p><strong>CodeFix</strong> · Un proyecto de <strong>CodeFlix</strong></p>
+      <p><strong>CodeFlix</strong></p>
     </div>
   </footer>
 </body>

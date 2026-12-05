@@ -1,0 +1,39 @@
+/* Estilos de la página Acerca de. Usa las variables de styles.css. */
+
+.contenedor--estrecho { max-width: 720px; }
+
+.acerca__rejilla {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.acerca__tarjeta {
+  background: var(--superficie);
+  border: 1px solid var(--gris-claro);
+  border-radius: var(--radio);
+  padding: 1.25rem;
+}
+
+.acerca__tarjeta h3 {
+  font-family: var(--fuente-texto);
+  font-size: 1.05rem;
+  margin: 0 0 .5rem;
+}
+
+.acerca__tarjeta p {
+  margin: 0;
+  color: var(--gris-medio);
+}
+
+@media (max-width: 900px) {
+  .acerca__rejilla {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 420px) {
+  .acerca__rejilla {
+    grid-template-columns: 1fr;
+  }
+}

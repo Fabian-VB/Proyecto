@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Favoritos | CodeFlix Drama - Un proyecto de CodeFlix</title>
+  <meta name="description" content="Tus películas de drama favoritas, guardadas en este navegador.">
+  <script src="../js/tema-temprano.js"></script>
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/peliculas.js" defer></script>
+  <script src="../js/favoritos.js" defer></script>
+  <script src="../js/menu.js" defer></script>
+  <script src="../js/favoritos-pagina.js" defer></script>
+  <script src="../js/tema.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__barra">
+      <a class="marca" href="../index.html" aria-label="CodeFlix, ir al inicio">
+        <span class="marca__logo" aria-hidden="true">CF</span>
+        <span class="marca__nombre">CodeFlix <span class="marca__genero">Drama</span></span>
+      </a>
+
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-boton__texto">Menú</span>
+      </button>
+
+      <nav class="menu" id="menu-principal" aria-label="Principal">
+        <ul class="menu__lista">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../index.html#catalogo">Catálogo</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="favoritos.html" aria-current="page">Favoritos</a></li>
+          <li><a href="acerca.html">Acerca de</a></li>
+        </ul>
+      </nav>
+
+      <span class="sello">Parte de CodeFlix</span>
+      <button class="tema-boton" id="tema-boton" type="button" aria-pressed="false">🌙 Modo oscuro</button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="migas"><a href="../index.html#catalogo">← Volver al catálogo</a></p>
+        <h1>Tus favoritos</h1>
+        <p class="catalogo__estado">Guardados solo en este navegador: no se comparten entre dispositivos.</p>
+        <div class="rejilla" id="favoritos-rejilla"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__contenido">
+      <p><strong>CodeFlix</strong></p>
+    </div>
+  </footer>
+</body>
+</html>
