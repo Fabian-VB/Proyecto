@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acerca de | CodeFlix Drama - Un proyecto de CodeFlix</title>
+  <meta name="description" content="Conoce CodeFlix y el proyecto CodeFlix Drama, un sitio dedicado al cine de drama.">
+  <script src="../js/tema-temprano.js"></script>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/acerca.css">
+  <script src="../js/menu.js" defer></script>
+  <script src="../js/tema.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__barra">
+      <a class="marca" href="../index.html" aria-label="CodeFlix, ir al inicio">
+        <span class="marca__logo" aria-hidden="true">CF</span>
+        <span class="marca__nombre">CodeFlix <span class="marca__genero">Drama</span></span>
+      </a>
+
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-boton__texto">Menú</span>
+      </button>
+
+      <nav class="menu" id="menu-principal" aria-label="Principal">
+        <ul class="menu__lista">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../index.html#catalogo">Catálogo</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="favoritos.html">Favoritos</a></li>
+          <li><a href="acerca.html" aria-current="page">Acerca de</a></li>
+        </ul>
+      </nav>
+
+      <span class="sello">Parte de CodeFlix</span>
+      <button class="tema-boton" id="tema-boton" type="button" aria-pressed="false">🌙 Modo oscuro</button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="acerca-titulo">
+      <div class="contenedor hero__grid">
+        <div class="hero__texto">
+          <h1 id="acerca-titulo">Acerca de CodeFlix</h1>
+          <p>CodeFlix es la compañía ficticia creada para el curso de Ingeniería de Software. CodeFlix Drama es uno de sus proyectos temáticos: un espacio dedicado por completo al cine de drama.</p>
+          <a class="boton boton--claro" href="../index.html#catalogo">Ver catálogo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="ofrece-titulo">
+      <div class="contenedor">
+        <h2 id="ofrece-titulo">Qué puedes hacer aquí</h2>
+        <div class="acerca__rejilla">
+          <article class="acerca__tarjeta">
+            <h3>Explorar el catálogo</h3>
+            <p>Un listado de películas de drama, cada una con póster, año y director.</p>
+          </article>
+          <article class="acerca__tarjeta">
+            <h3>Buscar por título</h3>
+            <p>Encuentra una película por su título en español o en el idioma original.</p>
+          </article>
+          <article class="acerca__tarjeta">
+            <h3>Consultar cada ficha</h3>
+            <p>Sinopsis, reparto, calificación y películas similares para cada título.</p>
+          </article>
+          <article class="acerca__tarjeta">
+            <h3>Dejar tu recomendación</h3>
+            <p>Cuéntanos qué tipo de drama te gusta a través del formulario de contacto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--alterna" aria-labelledby="proyecto-titulo">
+      <div class="contenedor contenedor--estrecho">
+        <h2 id="proyecto-titulo">Sobre el proyecto</h2>
+        <p>CodeFlix Drama se construyó con HTML, CSS y JavaScript como proyecto final del curso de Ingeniería de Software, aplicando requisitos, modelado UML y buenas prácticas de codificación.</p>
+        <a class="boton" href="contacto.html">Escríbenos</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__contenido">
+      <p><strong>CodeFlix</strong></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -96,6 +96,11 @@
 
     enlace.append(crearPoster(pelicula), nombre, meta, director);
     tarjeta.append(enlace);
+
+    if (window.Favoritos) {
+      tarjeta.append(window.Favoritos.crearBoton(pelicula.id));
+    }
+
     return tarjeta;
   }
 

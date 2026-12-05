@@ -1,0 +1,184 @@
+/* Estilos de la ficha de detalle. Usa las variables de styles.css. */
+
+.detalle__grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 320px) 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.detalle__poster {
+  aspect-ratio: 2 / 3;
+  background: var(--gris-claro);
+  border-radius: var(--radio);
+  overflow: hidden;
+}
+
+.detalle__poster img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detalle__poster--vacio {
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  text-align: center;
+  font-family: var(--fuente-titulos);
+  font-weight: 700;
+  color: var(--texto);
+}
+
+.detalle__info h1 {
+  margin-bottom: .25rem;
+}
+
+.detalle__original {
+  margin: 0 0 .75rem;
+  color: var(--gris-medio);
+  font-style: italic;
+}
+
+.detalle__meta {
+  margin: 0 0 .5rem;
+  color: var(--gris-medio);
+}
+
+.detalle__calificacion {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  padding: .55rem .9rem;
+  border-radius: 999px;
+  background: var(--gris-equipo);
+  color: var(--blanco);
+  font-weight: 600;
+  font-size: .9rem;
+  white-space: nowrap;
+}
+
+.detalle__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.detalle__bloque {
+  margin-top: 1.5rem;
+}
+
+.detalle__bloque h2 {
+  font-size: 1.1rem;
+}
+
+.detalle__trailer {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radio);
+  overflow: hidden;
+}
+
+.detalle__trailer iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (max-width: 700px) {
+  .detalle__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detalle__poster {
+    max-width: 280px;
+  }
+}
+
+/* Notas personales (locales, sin cuenta) */
+.detalle__notas {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--gris-claro);
+}
+
+.detalle__notas-ayuda {
+  margin: 0 0 1rem;
+  color: var(--gris-medio);
+  font-size: .9rem;
+}
+
+.detalle__notas-form {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  max-width: 560px;
+  margin-bottom: 1.5rem;
+}
+
+.detalle__notas-form textarea {
+  width: 100%;
+  font: inherit;
+  padding: .65rem .8rem;
+  border: 1px solid var(--gris-medio);
+  border-radius: 6px;
+  background: var(--superficie);
+  color: var(--texto);
+  resize: vertical;
+}
+
+.detalle__notas-form .boton {
+  align-self: flex-start;
+  border: 0;
+  cursor: pointer;
+}
+
+.detalle__notas-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  max-width: 560px;
+}
+
+.detalle__nota {
+  background: var(--superficie);
+  border: 1px solid var(--gris-claro);
+  border-radius: var(--radio);
+  padding: 1rem;
+}
+
+.detalle__nota p {
+  margin: 0 0 .5rem;
+  overflow-wrap: anywhere;
+}
+
+.detalle__nota-pie {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: .85rem;
+  color: var(--gris-medio);
+}
+
+.detalle__nota-borrar {
+  border: 0;
+  background: none;
+  color: #b91c1c;
+  font: inherit;
+  font-size: .85rem;
+  cursor: pointer;
+  padding: 0;
+}
+
+.detalle__notas-vacio {
+  color: var(--gris-medio);
+}

@@ -1,8 +1,11 @@
-// Datos del catálogo de CodeFix (género: Drama)
+// Datos del catálogo de CodeFlix (género: Drama)
 // Se carga con <script src="js/peliculas.js"></script>
 // Para probar el estado vacío, cambia el arreglo por: const PELICULAS = [];
 // Los pósters van en la carpeta assets/
 // Datos tomados de fuentes públicas (TMDB / IMDb / Wikipedia)
+// subgenero: una de las categorías del formulario de contacto (pages/contacto.html)
+// calificacion: valoración aproximada de la crítica/público, solo referencial
+// trailerId: id de video de YouTube (opcional); si no existe, la ficha oculta el tráiler
 
 const PELICULAS = [
   {
@@ -14,7 +17,11 @@ const PELICULAS = [
     duracion: 142,
     sinopsis: "Un banquero condenado injustamente a cadena perpetua forja una amistad en prisión y mantiene viva la esperanza de ser libre.",
     poster: "assets/cadena-perpetua.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Social",
+    reparto: ["Tim Robbins", "Morgan Freeman", "Bob Gunton"],
+    calificacion: 9.3,
+    trailerId: ""
   },
   {
     id: 2,
@@ -25,7 +32,11 @@ const PELICULAS = [
     duracion: 175,
     sinopsis: "El patriarca de una familia mafiosa entrega el control de su imperio a su hijo más reacio, que cambiará para siempre.",
     poster: "assets/el-padrino.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Familiar",
+    reparto: ["Marlon Brando", "Al Pacino", "James Caan"],
+    calificacion: 9.2,
+    trailerId: ""
   },
   {
     id: 3,
@@ -36,7 +47,11 @@ const PELICULAS = [
     duracion: 195,
     sinopsis: "Un empresario alemán salva a más de mil judíos del Holocausto al emplearlos en sus fábricas.",
     poster: "assets/la-lista-de-schindler.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Histórico",
+    reparto: ["Liam Neeson", "Ben Kingsley", "Ralph Fiennes"],
+    calificacion: 9.0,
+    trailerId: ""
   },
   {
     id: 4,
@@ -47,7 +62,11 @@ const PELICULAS = [
     duracion: 96,
     sinopsis: "Un jurado debe decidir la suerte de un joven acusado de asesinato, pero uno de ellos se atreve a dudar.",
     poster: "assets/12-hombres-en-pugna.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Social",
+    reparto: ["Henry Fonda", "Lee J. Cobb", "Martin Balsam"],
+    calificacion: 9.0,
+    trailerId: ""
   },
   {
     id: 5,
@@ -58,7 +77,11 @@ const PELICULAS = [
     duracion: 142,
     sinopsis: "Un hombre de gran corazón y pocas pretensiones vive, sin proponérselo, algunos de los momentos clave de la historia de su país.",
     poster: "assets/forrest-gump.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Histórico",
+    reparto: ["Tom Hanks", "Robin Wright", "Gary Sinise"],
+    calificacion: 8.8,
+    trailerId: ""
   },
   {
     id: 6,
@@ -69,7 +92,11 @@ const PELICULAS = [
     duracion: 139,
     sinopsis: "Un empleado insomne y un vendedor de jabones fundan un club clandestino de peleas que se les va de las manos.",
     poster: "assets/el-club-de-la-pelea.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Psicológico",
+    reparto: ["Brad Pitt", "Edward Norton", "Helena Bonham Carter"],
+    calificacion: 8.8,
+    trailerId: ""
   },
   {
     id: 7,
@@ -80,7 +107,11 @@ const PELICULAS = [
     duracion: 126,
     sinopsis: "Un joven conserje con un talento extraordinario para las matemáticas enfrenta su pasado con ayuda de un terapeuta.",
     poster: "assets/en-busca-del-destino.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Psicológico",
+    reparto: ["Matt Damon", "Robin Williams", "Ben Affleck"],
+    calificacion: 8.3,
+    trailerId: ""
   },
   {
     id: 8,
@@ -91,7 +122,11 @@ const PELICULAS = [
     duracion: 122,
     sinopsis: "Un hombre de mediana edad, cansado de su rutina suburbana, decide darle un giro radical a su vida.",
     poster: "assets/belleza-americana.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Familiar",
+    reparto: ["Kevin Spacey", "Annette Bening", "Thora Birch"],
+    calificacion: 8.3,
+    trailerId: ""
   },
   {
     id: 9,
@@ -102,7 +137,11 @@ const PELICULAS = [
     duracion: 189,
     sinopsis: "Un guardia de una prisión descubre que uno de los condenados a muerte posee un don sobrenatural.",
     poster: "assets/la-milla-verde.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Social",
+    reparto: ["Tom Hanks", "Michael Clarke Duncan", "David Morse"],
+    calificacion: 8.6,
+    trailerId: ""
   },
   {
     id: 10,
@@ -113,7 +152,11 @@ const PELICULAS = [
     duracion: 107,
     sinopsis: "Un joven baterista ambicioso es llevado al límite por un instructor implacable en un conservatorio de música.",
     poster: "assets/whiplash.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Psicológico",
+    reparto: ["Miles Teller", "J.K. Simmons", "Paul Reiser"],
+    calificacion: 8.5,
+    trailerId: ""
   },
   {
     id: 11,
@@ -124,7 +167,11 @@ const PELICULAS = [
     duracion: 132,
     sinopsis: "Una familia sin recursos se infiltra poco a poco en la vida de una familia adinerada, con consecuencias inesperadas.",
     poster: "assets/parasitos.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Social",
+    reparto: ["Song Kang-ho", "Lee Sun-kyun", "Cho Yeo-jeong"],
+    calificacion: 8.5,
+    trailerId: ""
   },
   {
     id: 12,
@@ -135,7 +182,11 @@ const PELICULAS = [
     duracion: 111,
     sinopsis: "La vida de un joven afroamericano contada en tres etapas, mientras busca su identidad en un barrio difícil de Miami.",
     poster: "assets/luz-de-luna.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Psicológico",
+    reparto: ["Trevante Rhodes", "André Holland", "Janelle Monáe"],
+    calificacion: 7.4,
+    trailerId: ""
   },
   {
     id: 13,
@@ -146,7 +197,11 @@ const PELICULAS = [
     duracion: 137,
     sinopsis: "Una pareja de artistas atraviesa un divorcio que pone a prueba su relación y la custodia de su hijo.",
     poster: "assets/historia-de-un-matrimonio.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Familiar",
+    reparto: ["Scarlett Johansson", "Adam Driver", "Laura Dern"],
+    calificacion: 7.9,
+    trailerId: ""
   },
   {
     id: 14,
@@ -157,7 +212,11 @@ const PELICULAS = [
     duracion: 137,
     sinopsis: "Un hombre solitario regresa a su pueblo natal para hacerse cargo de su sobrino tras la muerte de su hermano.",
     poster: "assets/manchester-junto-al-mar.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Familiar",
+    reparto: ["Casey Affleck", "Michelle Williams", "Kyle Chandler"],
+    calificacion: 7.8,
+    trailerId: ""
   },
   {
     id: 15,
@@ -168,7 +227,11 @@ const PELICULAS = [
     duracion: 135,
     sinopsis: "La historia del matemático John Nash, su genio y su lucha contra la esquizofrenia.",
     poster: "assets/una-mente-brillante.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Biográfico",
+    reparto: ["Russell Crowe", "Jennifer Connelly", "Ed Harris"],
+    calificacion: 8.2,
+    trailerId: ""
   },
   {
     id: 16,
@@ -179,7 +242,11 @@ const PELICULAS = [
     duracion: 150,
     sinopsis: "Un pianista judío polaco lucha por sobrevivir a la ocupación nazi en el gueto de Varsovia.",
     poster: "assets/el-pianista.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Histórico",
+    reparto: ["Adrien Brody", "Thomas Kretschmann", "Frank Finlay"],
+    calificacion: 8.5,
+    trailerId: ""
   },
   {
     id: 17,
@@ -190,7 +257,11 @@ const PELICULAS = [
     duracion: 132,
     sinopsis: "Un entrenador de boxeo veterano acepta entrenar a una joven decidida a convertirse en profesional.",
     poster: "assets/golpes-del-destino.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Psicológico",
+    reparto: ["Clint Eastwood", "Hilary Swank", "Morgan Freeman"],
+    calificacion: 8.1,
+    trailerId: ""
   },
   {
     id: 18,
@@ -201,7 +272,11 @@ const PELICULAS = [
     duracion: 135,
     sinopsis: "Un año en la vida de una trabajadora doméstica de una familia de clase media en la Ciudad de México de los años setenta.",
     poster: "assets/roma.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Social",
+    reparto: ["Yalitza Aparicio", "Marina de Tavira", "Diego Cortina Autrey"],
+    calificacion: 7.7,
+    trailerId: ""
   },
   {
     id: 19,
@@ -212,7 +287,11 @@ const PELICULAS = [
     duracion: 154,
     sinopsis: "Un accidente de auto en la Ciudad de México cruza las vidas de tres personas de mundos muy distintos.",
     poster: "assets/amores-perros.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Social",
+    reparto: ["Gael García Bernal", "Vanessa Bauche", "Emilio Echevarría"],
+    calificacion: 8.1,
+    trailerId: ""
   },
   {
     id: 20,
@@ -223,6 +302,10 @@ const PELICULAS = [
     duracion: 102,
     sinopsis: "Cuatro personas ven cómo sus sueños se destruyen por la adicción en un descenso devastador.",
     poster: "assets/requiem-por-un-sueno.webp",
-    genero: "Drama"
+    genero: "Drama",
+    subgenero: "Psicológico",
+    reparto: ["Ellen Burstyn", "Jared Leto", "Jennifer Connelly"],
+    calificacion: 8.3,
+    trailerId: ""
   }
 ];
