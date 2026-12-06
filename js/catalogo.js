@@ -1,5 +1,5 @@
 // Pinta el catálogo de películas dentro de <section id="catalogo">
-// Requiere que js/peliculas.js se cargue antes (define PELICULAS)
+// Requiere que js/peliculas.js y js/utilidades.js se carguen antes (PELICULAS y CodeFlixUtil)
 
 (function () {
   const seccion = document.getElementById('catalogo');
@@ -47,10 +47,7 @@
   contenedor.append(titulo, buscador, estado, rejilla);
   seccion.replaceChildren(contenedor);
 
-  // Utilidades
-  function normalizar(texto) {
-    return texto.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  }
+  const util = window.CodeFlixUtil;
 
   function crearPoster(pelicula) {
     const caja = document.createElement('div');
@@ -133,11 +130,7 @@
   // Búsqueda en vivo por título (en español u original)
   campo.addEventListener('input', function () {
     const consulta = campo.value.trim();
-    const q = normalizar(consulta);
-    const resultado = peliculas.filter(function (p) {
-      return normalizar(p.titulo).includes(q) || normalizar(p.tituloOriginal || '').includes(q);
-    });
-    mostrar(resultado, consulta);
+    mostrar(util.buscarPorTitulo(peliculas, consulta), consulta);
   });
 
   mostrar(peliculas, '');
