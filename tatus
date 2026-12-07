@@ -1,0 +1,24 @@
+[33m14888a2[m[33m ([m[1;36mHEAD -> [m[1;32mlider[m[33m, [m[1;31morigin/lider[m[33m)[m HEAD@{0}: checkout: moving from main to lider
+[33m2384904[m[33m ([m[1;31morigin/main[m[33m, [m[1;32mmain[m[33m)[m HEAD@{1}: pull: Fast-forward
+[33mb40073e[m HEAD@{2}: checkout: moving from lider to main
+[33m14888a2[m[33m ([m[1;36mHEAD -> [m[1;32mlider[m[33m, [m[1;31morigin/lider[m[33m)[m HEAD@{3}: reset: moving to ORIG_HEAD
+[33m14888a2[m[33m ([m[1;36mHEAD -> [m[1;32mlider[m[33m, [m[1;31morigin/lider[m[33m)[m HEAD@{4}: commit: cambios de docs
+[33m1fcaacb[m HEAD@{5}: commit: adicion de documentos
+[33mfa2b11f[m HEAD@{6}: commit: enlaces
+[33mce232c8[m HEAD@{7}: commit: adicion de documentos
+[33mdc1c731[m HEAD@{8}: commit: adicion de la pagina contacto
+[33mbaadb56[m HEAD@{9}: commit: arreglos de diseno
+[33mc591ad5[m HEAD@{10}: commit: adicion de assets
+[33m43086bf[m HEAD@{11}: commit: ajustes index
+[33m5463c6b[m HEAD@{12}: checkout: moving from main to lider
+[33mb40073e[m HEAD@{13}: pull: Fast-forward
+[33m8718913[m HEAD@{14}: checkout: moving from lider to main
+[33m5463c6b[m HEAD@{15}: commit (merge): resolver conflictos al integrar UI/Frontend
+[33m4418b73[m HEAD@{16}: checkout: moving from lider to lider
+[33m4418b73[m HEAD@{17}: commit: agregar cambios de interfaz
+[33m8718913[m HEAD@{18}: checkout: moving from UI/Frontend to lider
+[33mf015bb6[m[33m ([m[1;31morigin/UI/Frontend[m[33m, [m[1;32mUI/Frontend[m[33m)[m HEAD@{19}: reset: moving to HEAD
+[33mf015bb6[m[33m ([m[1;31morigin/UI/Frontend[m[33m, [m[1;32mUI/Frontend[m[33m)[m HEAD@{20}: checkout: moving from lider to UI/Frontend
+[33m8718913[m HEAD@{21}: checkout: moving from main to lider
+[33m8718913[m HEAD@{22}: Branch: renamed refs/heads/main to refs/heads/main
+[33m8718913[m HEAD@{24}: commit (initial): configuracion inicial del proyecto
