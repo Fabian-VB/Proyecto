@@ -27,7 +27,11 @@
     } else {
       document.documentElement.removeAttribute('data-tema');
     }
-    localStorage.setItem('codeflix-tema', oscuro ? 'oscuro' : 'claro');
+    try {
+      localStorage.setItem('codeflix-tema', oscuro ? 'oscuro' : 'claro');
+    } catch (e) {
+      // Modo privado o almacenamiento bloqueado: el tema igual cambia, solo no se recuerda.
+    }
     actualizarBoton(oscuro);
   });
 })();
